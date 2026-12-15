@@ -1,0 +1,10 @@
+Hi Lakhansing,
+
+24h failover canary results:
+• 3 simulated degrades, all failed over mid-stream, zero player resets
+• No measurable QoE hit during failover
+• Circuit breaker recovered cleanly each time
+
+I'd like to widen to a second region tomorrow. Can you sign off?
+
+Nikhil
